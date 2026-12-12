@@ -1,0 +1,15 @@
+order_id,customer_id,date,product_id,product_name,category,quantity,unit_price,line_total,first_name,last_name,city
+1,1,2020-03-02 00:00:00+00:00,1,"Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",men's clothing,4,109.95,439.8,john,doe,kilcoole
+1,1,2020-03-02 00:00:00+00:00,2,Mens Casual Premium Slim Fit T-Shirts ,men's clothing,1,22.3,22.3,john,doe,kilcoole
+1,1,2020-03-02 00:00:00+00:00,3,Mens Cotton Jacket,men's clothing,6,55.99,335.94,john,doe,kilcoole
+2,1,2020-01-02 00:00:00+00:00,2,Mens Casual Premium Slim Fit T-Shirts ,men's clothing,4,22.3,89.2,john,doe,kilcoole
+2,1,2020-01-02 00:00:00+00:00,1,"Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",men's clothing,10,109.95,1099.5,john,doe,kilcoole
+2,1,2020-01-02 00:00:00+00:00,5,John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet,jewelery,2,695.0,1390.0,john,doe,kilcoole
+3,2,2020-03-01 00:00:00+00:00,1,"Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",men's clothing,2,109.95,219.9,david,morrison,kilcoole
+3,2,2020-03-01 00:00:00+00:00,9,WD 2TB Elements Portable External Hard Drive - USB 3.0 ,electronics,1,64.0,64.0,david,morrison,kilcoole
+4,3,2020-01-01 00:00:00+00:00,1,"Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",men's clothing,4,109.95,439.8,kevin,ryan,Cullman
+5,3,2020-03-01 00:00:00+00:00,7,White Gold Plated Princess,jewelery,1,9.99,9.99,kevin,ryan,Cullman
+5,3,2020-03-01 00:00:00+00:00,8,Pierced Owl Rose Gold Plated Stainless Steel Double,jewelery,1,10.99,10.99,kevin,ryan,Cullman
+6,4,2020-03-01 00:00:00+00:00,10,SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s,electronics,2,109.0,218.0,don,romer,San Antonio
+6,4,2020-03-01 00:00:00+00:00,12,WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive,electronics,3,114.0,342.0,don,romer,San Antonio
+7,8,2020-03-01 00:00:00+00:00,18,MBJ Women's Solid Short Sleeve Boat Neck V ,women's clothing,1,9.85,9.85,william,hopkins,mesa
